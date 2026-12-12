@@ -26,7 +26,7 @@
 | 🖥️ [**program**](https://github.com/1NaserQ8/program) | Systems programming coursework — processes, signals, Unix I/O, sockets, concurrency + **NetQuiz** client/server team project | C · Linux |
 | 🌐 [**web-development**](https://github.com/1NaserQ8/web-development) | Two full-stack team projects: **Trip Kuwait**, a travel site with hotels, restaurants and events, and a MERN app with an interactive OpenLayers map | React · Node.js · Express · MongoDB |
 | 🗄️ [**database**](https://github.com/1NaserQ8/database) | Database Systems coursework + **Car Crash** project built on the [Chicago Traffic Crashes](https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data) dataset | SQL · ER Modeling |
-| 🎮 [**game-jam**](https://github.com/1NaserQ8/game-jam) | 3D third-person collectible game made at the **Kuwait University Game Jam** | Unity · C# |
+| 🎮 [**game-development**](https://github.com/1NaserQ8/game-development) | 3D third-person collectible game made at the **Kuwait University Game Jam** | Unity · C# |
 
 ---
 <p align="center">⭐ Thanks for visiting my profile!</p>
