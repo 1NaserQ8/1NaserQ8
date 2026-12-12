@@ -15,13 +15,14 @@
 
 ### 🛠️ Languages & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,js,html,css,react,vite,nodejs,express,mongodb,mysql,linux,git,github,vscode,unity&perline=8" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,py,js,html,css,react,vite,nodejs,express,mongodb,mysql,linux,git,github,vscode,unity&perline=8" alt="skills"/>
 </p>
 
 ### 🚀 Featured Projects
 
 | Project | Description | Tech |
 |---------|-------------|------|
+| ⭐ [**Najma**](https://claude.ai/artifact/2Vhg5FY72Yn1L8GJu7Eqje) | AI banking agent in English and Arabic, built for the **Gulf Bank Datathon 2026**. It blocks cards, orders statements and answers loan questions, and code checks the bank's rules before every action | Python · LLM tool calling |
 | 🖥️ [**program**](https://github.com/1NaserQ8/program) | Systems programming coursework — processes, signals, Unix I/O, sockets, concurrency + **NetQuiz** client/server team project | C · Linux |
 | 🗺️ [**website-1**](https://github.com/1NaserQ8/website-1) | Full-stack MERN web app with an interactive OpenLayers map | React · Express · MongoDB |
 | 🌐 [**website-2**](https://github.com/1NaserQ8/website-2) | **Trip Kuwait** — full-stack team website with Node/Express backend | JavaScript · Node.js |
