@@ -6,27 +6,35 @@
   <img src="https://img.shields.io/badge/Location-Kuwait-2ea44f?style=for-the-badge" alt="Kuwait"/>
 </p>
 
----
-
-### 🧑‍💻 About Me
-- 🎓 Studying **Computer Science** at **Kuwait University**
-- ⚙️ Interested in **systems programming**, **databases**, and **full-stack web development**
-- 🌱 Always learning and building new projects
-
 ### 🛠️ Languages & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,py,js,html,css,react,vite,nodejs,express,mongodb,mysql,linux,git,github,vscode,unity&perline=8" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,py,js,html,css,react,vite,nodejs,express,mongodb,mysql,linux,git,github,vscode,unity&perline=9" alt="skills"/>
 </p>
 
-### 🚀 Featured Projects
+---
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| ⭐ [**agentic-ai**](https://github.com/1NaserQ8/agentic-ai) | **Najma**, an AI banking agent in English and Arabic, built for the **Gulf Bank Datathon 2026**. It blocks cards, orders statements and answers loan questions, and code checks the bank's rules before every action. **30/30** requests correct in the official practice runs; the improved version passes all **160** offline test cases plus its safety tests. [Landing page](https://claude.ai/artifact/2Vhg5FY72Yn1L8GJu7Eqje) | Python · LLM tool calling |
-| 🖥️ [**program**](https://github.com/1NaserQ8/program) | Systems programming coursework — processes, signals, Unix I/O, sockets, concurrency + **NetQuiz** client/server team project | C · Linux |
-| 🌐 [**web-development**](https://github.com/1NaserQ8/web-development) | Two full-stack team projects: **Trip Kuwait**, a travel site with hotels, restaurants and events, and a MERN app with an interactive OpenLayers map | React · Node.js · Express · MongoDB |
-| 🗄️ [**database**](https://github.com/1NaserQ8/database) | Database Systems coursework + **Car Crash** project built on the [Chicago Traffic Crashes](https://data.cityofchicago.org/Transportation/Traffic-Crashes-Crashes/85ca-t3if/about_data) dataset | SQL · ER Modeling |
-| 🎮 [**game-development**](https://github.com/1NaserQ8/game-development) | 3D third-person collectible game made at the **Kuwait University Game Jam** | Unity · C# |
+### 🎓 Courses I took (with files)
+All courses are in one place: **[Kuwait-University-Courses-and-Projects](https://github.com/1NaserQ8/Kuwait-University-Courses-and-Projects)**. Open it, pick a course, and its page explains the course and the files.
+
+| Course | What I learned | Files |
+|---|---|---|
+| **CS223** Systems Programming | C on Linux: processes, signals, sockets, threads | 16 labs · 3 HW · NetQuiz project → [program](https://github.com/1NaserQ8/program) |
+| **CS470** Database Systems | ER modeling, SQL, relational design | 23 labs · 5 HW · Car Crash project → [database](https://github.com/1NaserQ8/database) |
+| **CS390** Software Engineering | Requirements, design, implementation, testing | 3 reports · CS ARCS code + 47 tests 🔒 |
+| **Web Development** | React, Node.js, Express, MongoDB | Trip Kuwait + MERN map app → [web-development](https://github.com/1NaserQ8/web-development) |
+| **Bioinformatics** | Biological databases, data analysis | Group research project (Python, data) 🔒 |
+| **CS491** Capstone I | Team project: proposal → prototype | ProofYouKnow (Moodle, Docker, security) 🔒 |
+
+🔒 = private repository
+
+---
+
+### 🏆 Hackathons & Competitions → [Hackathons-and-Competitions](https://github.com/1NaserQ8/Hackathons-and-Competitions)
+
+| Event | Project | Files |
+|---|---|---|
+| **Gulf Bank Datathon 2026** | Najma: bilingual (English/Arabic) AI banking agent | [agentic-ai](https://github.com/1NaserQ8/agentic-ai) |
+| **KU Game Jam** | 3D collectible game in Unity 6 | [game-development](https://github.com/1NaserQ8/game-development) |
 
 ---
 <p align="center">⭐ Thanks for visiting my profile!</p>
